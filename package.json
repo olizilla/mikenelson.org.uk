@@ -1,0 +1,18 @@
+{
+  "name": "mikenelson.org.uk",
+  "version": "1.0.0",
+  "description": "website for mikenelson.org.uk",
+  "homepage": "https://github.com/olizilla/mikenelson.org.uk#readme",
+  "bugs": {
+    "url": "https://github.com/olizilla/mikenelson.org.uk/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/olizilla/mikenelson.org.uk.git"
+  },
+  "license": "MIT",
+  "author": "olizilla",
+  "scripts": {
+    "deploy": "CLOUDFLARE_ACCOUNT_ID=d91b442a770c8f5731504db632ec990c npx -y wrangler pages deploy ./public --project-name=mikenelson"
+  }
+}
